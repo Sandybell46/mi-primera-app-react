@@ -1,0 +1,26 @@
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: 0.5s; /* Para que el cambio sea suave */
+}
+
+.light-theme {
+  background-color: #ffffff;
+  color: #213547;
+}
+
+.dark-theme {
+  background-color: #242424;
+  color: white;
+}
+
+.card {
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
